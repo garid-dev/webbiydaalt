@@ -78,12 +78,12 @@ button { cursor: pointer; }
 .page-heading { display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; padding: 33px 0 25px; }
 body[data-view="overview"] .view-breadcrumb,
 body[data-view="overview"] .page-heading { display: none; }
-.landing-hero { position: relative; isolation: isolate; display: grid; grid-template-columns: minmax(0, .9fr) minmax(300px, 1.1fr); align-items: center; min-height: max(620px, calc(100vh - 150px)); min-height: max(620px, calc(100svh - 150px)); margin: 24px 0 22px; padding: clamp(32px, 5vw, 64px); overflow: hidden; border-radius: 20px; background: linear-gradient(118deg, #123f65 0%, #176b8d 58%, #248ea7 100%); color: #fff; }
+.landing-hero { position: relative; isolation: isolate; display: grid; grid-template-columns: minmax(0, .8fr) minmax(300px, 1.2fr); align-items: center; min-height: max(700px, calc(100vh - 130px)); min-height: max(700px, calc(100svh - 130px)); margin: 24px 0 22px; padding: clamp(32px, 5vw, 64px); overflow: hidden; border-radius: 20px; background: linear-gradient(118deg, #123f65 0%, #176b8d 58%, #248ea7 100%); color: #fff; }
 .landing-hero::before { position: absolute; z-index: -1; top: -150px; right: 24%; width: 390px; height: 390px; border: 1px solid #ffffff24; border-radius: 50%; content: ""; }
 .landing-hero::after { position: absolute; z-index: -1; right: -100px; bottom: -240px; width: 480px; height: 480px; border: 1px solid #ffffff20; border-radius: 50%; content: ""; }
 .landing-copy { max-width: 600px; }
 .landing-kicker { margin: 0 0 13px; color: #a9eaff; font-size: 10px; font-weight: 800; letter-spacing: 1.7px; }
-.landing-copy h1 { max-width: 650px; margin: 0 0 18px; font-size: clamp(38px, 5vw, 72px); line-height: 1.1; letter-spacing: -2px; }
+.landing-copy h1 { max-width: 650px; margin: 0 0 18px; font-size: clamp(38px, 5.3vw, 76px); line-height: 1.1; letter-spacing: -2px; }
 .landing-copy > p:not(.landing-kicker) { max-width: 520px; margin: 0; color: #e0f3ff; font-size: 15px; line-height: 1.7; }
 .landing-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
 .landing-hero .primary-button { min-height: 43px; padding-inline: 17px; background: #fff; border-color: #fff; color: #155578; }
@@ -91,7 +91,7 @@ body[data-view="overview"] .page-heading { display: none; }
 .landing-hero .outline-button { min-height: 43px; padding-inline: 17px; border-color: #ffffff75; background: #ffffff10; color: #fff; }
 .landing-hero .outline-button:hover { background: #ffffff20; }
 .landing-visual { position: relative; display: grid; place-items: center; min-height: 500px; }
-.landing-visual img { display: block; width: min(100%, 640px); max-height: min(70vh, 620px); height: auto; object-fit: contain; filter: drop-shadow(0 20px 30px #062d4630); }
+.landing-visual img { display: block; width: min(100%, 760px); max-height: min(74vh, 700px); height: auto; object-fit: contain; filter: drop-shadow(0 20px 30px #062d4630); }
 .water-badge { position: absolute; right: 0; bottom: 23px; display: inline-flex; align-items: center; gap: 8px; padding: 10px 14px; border: 1px solid #ffffff55; border-radius: 999px; background: #ffffff1a; color: #fff; font-size: 11px; font-weight: 700; backdrop-filter: blur(8px); }
 .water-badge span { display: grid; width: 20px; height: 20px; place-items: center; border-radius: 50%; background: #b7f0dc; color: #17684f; }
 .filter-care { margin: 0 0 20px; padding: clamp(20px, 3vw, 30px); border: 1px solid var(--line); border-radius: 14px; background: var(--paper); }
@@ -330,7 +330,7 @@ tbody tr:hover { background: #fcfdfc; }
   .nav-icon { width: 14px; font-size: 13px; }
   .nav-count { display: none; }
   .main-content { padding: 0 14px 18px; }
-  .landing-hero { min-height: max(580px, calc(100vh - 160px)); min-height: max(580px, calc(100svh - 160px)); grid-template-columns: 1fr; grid-template-rows: auto 1fr; align-content: space-between; gap: 6px; margin: 14px 0 14px; padding: 25px 20px 20px; border-radius: 15px; }
+  .landing-hero { min-height: max(440px, calc(100vh - 210px)); min-height: max(440px, calc(100svh - 210px)); grid-template-columns: 1fr; grid-template-rows: auto 1fr; align-content: space-between; gap: 6px; margin: 14px 0 14px; padding: 25px 20px 20px; border-radius: 15px; }
   .landing-copy h1 { max-width: 440px; font-size: clamp(31px, 9vw, 42px); }
   .landing-copy > p:not(.landing-kicker) { font-size: 13px; }
   .landing-actions { margin-top: 18px; }
@@ -384,4 +384,13 @@ tbody tr:hover { background: #fcfdfc; }
   .feedback-field-message { grid-column: auto; }
   .feedback-list { padding: 0 13px; }
   .feedback-item-top { align-items: flex-start; flex-direction: column; gap: 4px; }
+}
+@media (min-width: 601px) and (max-width: 700px) {
+  .landing-hero { grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); grid-template-rows: 1fr; gap: 8px; padding: 24px; }
+  .landing-copy h1 { font-size: clamp(30px, 5.2vw, 40px); letter-spacing: -1.3px; }
+  .landing-actions { gap: 7px; margin-top: 15px; }
+  .landing-actions .primary-button, .landing-actions .outline-button { min-height: 36px; padding-inline: 9px; font-size: 9px; }
+  .landing-visual { min-height: 0; }
+  .landing-visual img { width: min(100%, 420px); max-height: min(65vh, 360px); }
+  .water-badge { right: 0; bottom: 8px; padding: 7px 9px; font-size: 8px; }
 }
