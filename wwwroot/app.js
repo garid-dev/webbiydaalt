@@ -590,6 +590,7 @@ function renderAll() {
 
 function setView(view) {
   state.currentView = viewInfo[view] ? view : "overview";
+  document.body.dataset.view = state.currentView;
   for (const panel of document.querySelectorAll(".view-panel")) {
     panel.hidden = panel.id !== `${state.currentView}-view`;
   }

@@ -8,10 +8,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=filters-20261119">
-  <script src="app.js?v=filters-20261119" defer></script>
+  <link rel="stylesheet" href="styles.css?v=homepage-20261203">
+  <script src="app.js?v=homepage-20261203" defer></script>
 </head>
-<body>
+<body data-view="overview">
   <div class="app-shell">
     <header class="site-header">
       <a class="brand" href="#" aria-label="Усны бүртгэл нүүр хуудас">
@@ -60,6 +60,48 @@
       <div id="success-toast" class="success-toast" role="status" hidden></div>
 
       <section class="view-panel" id="overview-view">
+        <section class="landing-hero" aria-labelledby="landing-title">
+          <div class="landing-copy">
+            <p class="landing-kicker">ЦЭВЭР УСНЫ ХЯНАЛТ</p>
+            <h1 id="landing-title">Цэвэр ус — өдөр бүрийн зөв сонголт</h1>
+            <p>ШУТИС-ийн ус цэвэршүүлэгч төхөөрөмж, шүүлтүүрийн солих хугацааг нэг дороос хянаарай.</p>
+            <div class="landing-actions">
+              <button class="primary-button" type="button" data-view="filters">Шүүлтүүрүүд харах <span>→</span></button>
+              <a class="outline-button" href="#filter-care">Арчилгааны зөвлөмж</a>
+            </div>
+          </div>
+          <div class="landing-visual">
+            <img src="water-filter.svg" alt="Ус цэвэршүүлэгч төхөөрөмж, усны аяганы дүрслэл" width="520" height="440">
+            <span class="water-badge"><span aria-hidden="true">✓</span> Цэвэр усны хяналт</span>
+          </div>
+        </section>
+
+        <section class="filter-care" id="filter-care" aria-labelledby="filter-care-title">
+          <div class="filter-care-heading">
+            <p class="section-kicker">УСНЫ ШҮҮЛТҮҮРИЙН АЧ ТУС</p>
+            <h2 id="filter-care-title">Шүүлтүүрээ хугацаанд нь сольж хэвшээрэй</h2>
+            <p>Зөв арчилгаа нь усны амт, төхөөрөмжийн хэвийн ажиллагаанд тусална.</p>
+          </div>
+          <div class="benefit-grid">
+            <article class="benefit-card">
+              <span class="benefit-icon" aria-hidden="true">◉</span>
+              <h3>Усны амт, үнэрийг дэмжинэ</h3>
+              <p>Зориулалтын шүүлтүүрээ үйлдвэрлэгчийн зааврын дагуу солих нь усны таатай амтыг хадгалахад тусалдаг.</p>
+            </article>
+            <article class="benefit-card">
+              <span class="benefit-icon" aria-hidden="true">↻</span>
+              <h3>Төхөөрөмжөө зөв арчилна</h3>
+              <p>Тогтмол үйлчилгээ, хугацаандаа хийсэн солилт нь төхөөрөмжийг хэвийн ашиглахад дэмжлэг болно.</p>
+            </article>
+            <article class="benefit-card">
+              <span class="benefit-icon" aria-hidden="true">◷</span>
+              <h3>Солих хугацаагаа мартуулахгүй</h3>
+              <p>Суурилуулсан огноогоо бүртгүүлж, удахгүй солих шүүлтүүрийн сануулгыг ашиглаарай.</p>
+            </article>
+          </div>
+          <p class="filter-care-note"><strong>Санамж:</strong> Шүүлтүүрийн төрөл, солих давтамж өөр өөр байдаг тул төхөөрөмжийн зааврыг дагана уу.</p>
+        </section>
+
         <div class="stat-grid" id="stat-grid">
           <article class="stat-card">
             <div class="stat-top"><span class="stat-label">Нийт төхөөрөмж</span><span class="stat-icon mint">◉</span></div>
